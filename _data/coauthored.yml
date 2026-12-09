@@ -1,0 +1,247 @@
+# Co-authored publications (generated from Crossref records, December 2026).
+# Lead-author work lives in _publications/ instead.
+
+- title: "A critical review of artificial intelligence in biomaterials science from machine learning and explainable AI to real-time adaptive materials"
+  authors: "A. Puspitasari, T. K. N. Duong, A. F. Wibowo, V. H. M. Doan, T. T. Vo, J. Choi, Y. H. Kim, J. S. Ahn, S. Mondal, J. Oh"
+  venue: "Biomaterials Advances, vol. 190, art. 215185"
+  year: 2027
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.bioadv.2026.215185"
+
+- title: "Dual-Fast Scanning Acoustic Microscopy (DFSAM): a high-speed dual-side ultrasound imaging system for thick sample inspection"
+  authors: "Q. D. Nguyen, L. H. Tran, T. H. Vo, D. D. Vu, T. T. H. Vu, T. N. Nguyen, T. T. Vo, V. H. M. Doan, V. H. Pham, J. Choi, S. Mondal, J. Oh"
+  venue: "Applied Acoustics, vol. 257, art. 111568"
+  year: 2027
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.apacoust.2026.111568"
+
+- title: "Binary solvent-induced organohydrogel with double-cross-linked network for electrical stimulation and enhanced cell migration"
+  authors: "T. K. N. Duong, T. N. L. Phan, T. X. Nguyen, T. T. Truong, V. H. M. Doan, J. Choi, P. Dhar, S. Y. Nam, J. S. Ahn, J. Oh, S. Mondal"
+  venue: "Reactive and Functional Polymers, vol. 222, art. 106699"
+  year: 2026
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.reactfunctpolym.2026.106699"
+
+- title: "Biomaterial Strategies for Three-Dimensional Bioprinting and Drug Delivery Application"
+  authors: "T. N. L. Phan, T. T. Truong, T. H. Vo, V. H. Pham, T. X. Nguyen, T. K. N. Duong, V. H. M. Doan, J. Choi, M. Misra, J. Oh, S. Mondal"
+  venue: "Materials, vol. 19, no. 11, art. 2186"
+  year: 2026
+  type: "Journal"
+  url: "https://doi.org/10.3390/ma19112186"
+
+- title: "CFD-Guided Shadowing-Aware Acoustic Path Selection for Accurate Wind Estimation in Ultrasonic Anemometers"
+  authors: "T. M. K. Nguyen, T. D. Nguyen, L. T. A. Vi, T. D. Le, T. D. Nguyen, M. Q. Nguyen, J. S. Ahn, T. T. Nguyen, S. Mondal, V. H. M. Doan, J. Choi, J. Oh"
+  venue: "Sensors, vol. 26, no. 14, art. 4488"
+  year: 2026
+  type: "Journal"
+  url: "https://doi.org/10.3390/s26144488"
+
+- title: "Functional nanostructured biomaterials in cancer phototherapy and biomedicine"
+  authors: "T. X. Nguyen, T. K. N. Duong, T. T. Truong, T. N. L. Phan, V. H. M. Doan, D. T. Nguyen, J. Choi, U. Pal, J. S. Ahn, J. Oh, S. Mondal"
+  venue: "Coordination Chemistry Reviews, vol. 546, art. 217077"
+  year: 2026
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.ccr.2025.217077"
+
+- title: "MSCFMamba: Lightweight Mamba Model With Transfer Learning for Continuous Cuffless Blood Pressure Monitoring Using PPG and BCG"
+  authors: "L. T. A. Vi, T. D. Le, T. T. Vo, Q. P. Le, T. M. K. Nguyen, V. H. M. Doan, D. Ha, J. S. Ahn, J. Choi, J. Oh"
+  venue: "IEEE Internet of Things Journal, vol. 13, no. 20, pp. 46548-46562"
+  year: 2026
+  type: "Journal"
+  url: "https://doi.org/10.1109/JIOT.2026.3716950"
+
+- title: "MXene-based hybrid nanocomposites for enhanced enzyme-electrode electron transfer for high-performance glucose biosensing"
+  authors: "T. X. Nguyen, T. T. Truong, T. N. L. Phan, T. K. N. Duong, V. H. M. Doan, R. Ahmad, U. Pal, B. I. Lee, J. S. Ahn, J. Choi, J. Oh, S. Mondal"
+  venue: "Bioelectrochemistry, vol. 171, art. 109289"
+  year: 2026
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.bioelechem.2026.109289"
+
+- title: "PolarGNet: Geometry-Aware Graph Neural Networks for Wafer Map Defect Classification"
+  authors: "T. D. Le, V. H. M. Doan, J. Choi, J. Oh"
+  venue: "2026 8th Int. Conf. on Green Technology and Sustainable Development (GTSD), pp. 737-742"
+  year: 2026
+  type: "Conference"
+  url: "https://doi.org/10.1109/GTSD70918.2026.11722454"
+
+- title: "WaFIR: Wavelet-Fourier Mixture-of-Experts with Subband-Adaptive Routing for Blind All-in-One Image Restoration"
+  authors: "T. N. Nguyen, V. H. M. Doan, T. D. Le, T. T. Vo, T. T. H. Vu, T. H. Vo, J. Choi, J. Oh"
+  venue: "arXiv preprint arXiv:2610.29108"
+  year: 2026
+  type: "Preprint"
+  url: "https://arxiv.org/abs/2610.29108"
+
+- title: "Advanced Precision Dual Photothermal and Photodynamic Therapy for Prostate Cancer Using PSMA-ICG-Conjugated Gold Nanorods"
+  authors: "Y. Kim, S. Mondal, H. Shin, S. Tak, V. H. M. Doan, J. Oh, H. W. Kang"
+  venue: "ACS Biomaterials Science and Engineering, vol. 11, no. 6, pp. 3376-3388"
+  year: 2025
+  type: "Journal"
+  url: "https://doi.org/10.1021/acsbiomaterials.5c00209"
+
+- title: "Advancements, Challenges, and Future Perspectives of MXenes in Biomedicine"
+  authors: "T. N. L. Phan, T. X. Nguyen, T. T. Truong, T. K. N. Duong, V. H. M. Doan, T. T. Vo, M. Misra, J. Choi, U. Pal, J. Oh, S. Mondal"
+  venue: "SmartMat, vol. 6, no. 2, art. e70009"
+  year: 2025
+  type: "Journal"
+  url: "https://doi.org/10.1002/smm2.70009"
+
+- title: "Composite Biomaterial for Laser-Assisted Tissue Adhesive Wound Healing"
+  authors: "T. T. Truong, T. X. Nguyen, T. N. L. Phan, T. K. N. Duong, V. B. Nguyen, V. H. M. Doan, J. Choi, B. Lee, J. Oh, S. Mondal"
+  venue: "2025 2nd Int. Conf. on Health Science and Technology (ICHST), pp. 1-6"
+  year: 2025
+  type: "Conference"
+  url: "https://doi.org/10.1109/ICHST66555.2025.11428545"
+
+- title: "Construction of Conductive Hydrogels to Promote Cell Migration Through Electrical Stimulation for Rapid Wound Healing"
+  authors: "T. K. N. Duong, T. T. Truong, T. N. L. Phan, T. X. Nguyen, V. H. M. Doan, N. M. H. Vu, J. Choi, J. Oh, S. Mondal"
+  venue: "2025 2nd Int. Conf. on Health Science and Technology (ICHST), pp. 1-5"
+  year: 2025
+  type: "Conference"
+  url: "https://doi.org/10.1109/ICHST66555.2025.11428522"
+
+- title: "Facile Synthesis of Reduced Graphene Oxide Using L-Ascorbic Acid for Biomedical Application"
+  authors: "T. N. L. Phan, T. X. Nguyen, T. T. Truong, T. K. N. Duong, V. H. M. Doan, J. Choi, J. S. Ahn, J. Oh, S. Mondal"
+  venue: "2025 2nd Int. Conf. on Health Science and Technology (ICHST), pp. 1-6"
+  year: 2025
+  type: "Conference"
+  url: "https://doi.org/10.1109/ICHST66555.2025.11428491"
+
+- title: "GAN-Based Super-Resolution in Linear R-SAM Imaging for Enhanced Non-Destructive Semiconductor Measurement"
+  authors: "T. T. H. Vu, T. H. Vo, T. N. Nguyen, J. Choi, L. H. Tran, V. H. M. Doan, V. B. Nguyen, W. Lee, S. Mondal, J. Oh"
+  venue: "Applied Sciences, vol. 15, no. 12, art. 6780"
+  year: 2025
+  type: "Journal"
+  url: "https://doi.org/10.3390/app15126780"
+
+- title: "Hydrogel-Based Smart Materials for Wound Healing and Sensing"
+  authors: "T. K. N. Duong, T. T. Truong, T. N. L. Phan, T. X. Nguyen, V. H. M. Doan, T. T. Vo, J. Choi, U. Pal, P. Dhar, B. Lee, J. Oh, S. Mondal"
+  venue: "Aggregate, vol. 6, no. 6, art. e70047"
+  year: 2025
+  type: "Journal"
+  url: "https://doi.org/10.1002/agt2.70047"
+
+- title: "Multifunctional 2D MXene Nanosheets for Biomedical Applications"
+  authors: "T. X. Nguyen, T. N. L. Phan, T. T. Truong, T. K. N. Duong, V. H. M. Doan, J. Choi, U. Pal, J. Oh, S. Mondal"
+  venue: "2025 2nd Int. Conf. on Health Science and Technology (ICHST), pp. 1-6"
+  year: 2025
+  type: "Conference"
+  url: "https://doi.org/10.1109/ICHST66555.2025.11428506"
+
+- title: "Multisensor Smart Glove With Unsupervised Learning Model for Real-Time Wrist Motion Analysis in Golf Swing Biomechanics"
+  authors: "T. Tien Vo, Q. Phuong Le, H. Jung, J. Choi, T. Thu Ha Vu, V. Hoang Minh Doan, S. Mondal, J. Oh"
+  venue: "IEEE Internet of Things Journal, vol. 12, no. 11, pp. 16574-16586"
+  year: 2025
+  type: "Journal"
+  url: "https://doi.org/10.1109/JIOT.2025.3532630"
+
+- title: "Nano-biosensors for Detecting Microbial Pathogens in Agriculture"
+  authors: "S. Mondal, T. T. Truong, V. H. M. Doan, T. T. V. Phan, J. Choi, B. Lee, J. Oh"
+  venue: "Nano-microbiology for Sustainable Development (Springer), pp. 193-212"
+  year: 2025
+  type: "Book Chapter"
+  url: "https://doi.org/10.1007/978-3-031-78845-1_8"
+
+- title: "Near-infrared responsive Au-Mn-HAp nanocomposite for fluorescence imaging and combined phototherapy for breast cancer"
+  authors: "T. K. N. Duong, T. T. Truong, T. N. L. Phan, T. X. Nguyen, V. H. M. Doan, J. Choi, T. P. Nguyen, S. Lee, J. Ahn, J. Oh, S. Mondal"
+  venue: "Biomaterials Science, vol. 13, no. 18, pp. 5145-5163"
+  year: 2025
+  type: "Journal"
+  url: "https://doi.org/10.1039/d5bm00871a"
+
+- title: "Ni/Mn-doped hydroxyapatite nanoparticles for bioimaging and tumor-specific phototherapy"
+  authors: "T. X. Nguyen, T. N. L. Phan, T. T. Truong, T. K. N. Duong, V. H. M. Doan, H. S. Nguyen, T. T. V. Phan, J. Choi, J. S. Ahn, M. Misra, J. Oh, S. Mondal"
+  venue: "Ceramics International"
+  year: 2025
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.ceramint.2025.10.023"
+
+- title: "Piezoelectric based devices for digital healthcare application"
+  authors: "S. Mondal, T. T. Truong, T. T. Vo, V. H. M. Doan, J. Choi, B. Lee, J. Oh"
+  venue: "Advanced Sensors for Smart Healthcare (Elsevier), pp. 273-286"
+  year: 2025
+  type: "Book Chapter"
+  url: "https://doi.org/10.1016/B978-0-443-24790-3.00017-X"
+
+- title: "Synergistic Therapeutic Effects of Prussian Blue Erbium-Doped Hydroxyapatite Nanoparticles in Photothermal Photodynamic Cancer Therapy"
+  authors: "T. T. Truong, V. H. M. Doan, D. Q. Nguyen, Q. D. Nguyen, J. Choi, B. Subramaniyan, J. Ahn, B. Lee, J. Oh, S. Mondal"
+  venue: "ACS Biomaterials Science and Engineering, vol. 11, no. 5, pp. 2639-2652"
+  year: 2025
+  type: "Journal"
+  url: "https://doi.org/10.1021/acsbiomaterials.5c00027"
+
+- title: "Precision Cancer Therapy Enabled Anti-Epidermal Growth Factor Receptor-Conjugated Manganese Core Phthalocyanine Bismuth Nanocomposite for Dual Imaging-Guided Breast Cancer Treatment"
+  authors: "S. Mondal, S. Park, V. T. Nguyen, V. H. M. Doan, J. Choi, C. D. Ly, D. T. Phan, T. T. Truong, T. H. Vo, D. T. Nguyen, U. Pal, B. Lee, J. Oh"
+  venue: "Biomaterials Research, vol. 28, art. 0092"
+  year: 2024
+  type: "Journal"
+  url: "https://doi.org/10.34133/bmr.0092"
+
+- title: "Recent Advances in Biocompatible Coating Materials for Enhanced Medical Applications"
+  authors: "S. Mondal, T. T. Truong, V. H. M. Doan, J. Choi, B. Lee, J. Oh"
+  venue: "Medical Applications for Biocompatible Surfaces and Coatings (RSC), pp. 194-213"
+  year: 2024
+  type: "Book Chapter"
+  url: "https://doi.org/10.1039/9781837675555-00194"
+
+- title: "Recent Advances in Plasmonic Biosensors for Digital Healthcare Applications"
+  authors: "S. Mondal, V. H. M. Doan, T. T. Truong, J. Choi, S. Tak, B. Lee, J. Oh"
+  venue: "Biosensors: Developments, Challenges and Perspectives (Springer), pp. 191-212"
+  year: 2024
+  type: "Book Chapter"
+  url: "https://doi.org/10.1007/978-981-97-3048-3_10"
+
+- title: "Hydroxyapatite: A journey from biomaterials to advanced functional materials"
+  authors: "S. Mondal, S. Park, J. Choi, T. T. H. Vu, V. H. M. Doan, T. T. Vo, B. Lee, J. Oh"
+  venue: "Advances in Colloid and Interface Science, vol. 321, art. 103013"
+  year: 2023
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.cis.2023.103013"
+
+- title: "Biodegradable manganese-doped hydroxyapatite antitumor adjuvant as a promising photo-therapeutic for cancer treatment"
+  authors: "S. Park, J. Choi, V. H. M. Doan, S. H. O"
+  venue: "Frontiers in Molecular Biosciences, vol. 9, art. 1085458"
+  year: 2022
+  type: "Journal"
+  url: "https://doi.org/10.3389/fmolb.2022.1085458"
+
+- title: "Computational analysis of drug free silver triangular nanoprism theranostic probe plasmonic behavior for in-situ tumor imaging and photothermal therapy"
+  authors: "S. Mondal, J. L. Montaño-Priede, V. T. Nguyen, S. Park, J. Choi, V. H. M. Doan, T. M. T. Vo, T. H. Vo, N. Large, C. S. Kim, J. Oh"
+  venue: "Journal of Advanced Research, vol. 41, pp. 23-38"
+  year: 2022
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.jare.2022.02.006"
+
+- title: "Smart inexpensive quantitative urine glucose and contaminant bromide ion sensor based on metal nanoparticles with deep learning approach"
+  authors: "S. Mondal, S. Park, T. H. Vo, J. Choi, V. H. Minh Doan, D. T. Phan, C. S. Kim, B. I. Lee, J. Oh"
+  venue: "Materials Chemistry and Physics, vol. 287, art. 126289"
+  year: 2022
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.matchemphys.2022.126289"
+
+- title: "A multifunctional near-infrared laser-triggered drug delivery system using folic acid conjugated chitosan oligosaccharide encapsulated gold nanorods for targeted chemo-photothermal therapy"
+  authors: "P. Manivasagan, S. W. Jun, V. T. Nguyen, N. T. P. Truong, G. Hoang, S. Mondal, M. Santha Moorthy, H. Kim, T. T. Vy Phan, V. H. M. Doan, C. S. Kim, J. Oh"
+  venue: "Journal of Materials Chemistry B, vol. 7, no. 24, pp. 3811-3825"
+  year: 2019
+  type: "Journal"
+  url: "https://doi.org/10.1039/c8tb02823k"
+
+- title: "Anti-EGFR antibody conjugated thiol chitosan-layered gold nanoshells for dual-modal imaging-guided cancer combination therapy"
+  authors: "P. Manivasagan, V. T. Nguyen, S. W. Jun, G. Hoang, S. Mondal, H. Kim, V. H. M. Doan, J. Kim, C. S. Kim, J. Oh"
+  venue: "Journal of Controlled Release, vol. 311-312, pp. 26-42"
+  year: 2019
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.jconrel.2019.08.007"
+
+- title: "Chitosan/fucoidan multilayer coating of gold nanorods as highly efficient near-infrared photothermal agents for cancer therapy"
+  authors: "P. Manivasagan, G. Hoang, M. Santha Moorthy, S. Mondal, V. H. Minh Doan, H. Kim, T. T. Vy Phan, T. P. Nguyen, J. Oh"
+  venue: "Carbohydrate Polymers, vol. 211, pp. 360-369"
+  year: 2019
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.carbpol.2019.01.010"
+
+- title: "Thiol chitosan-wrapped gold nanoshells for near-infrared laser-induced photothermal destruction of antibiotic-resistant bacteria"
+  authors: "P. Manivasagan, F. Khan, G. Hoang, S. Mondal, H. Kim, V. Hoang Minh Doan, Y. M. Kim, J. Oh"
+  venue: "Carbohydrate Polymers, vol. 225, art. 115228"
+  year: 2019
+  type: "Journal"
+  url: "https://doi.org/10.1016/j.carbpol.2019.115228"

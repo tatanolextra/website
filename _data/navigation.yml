@@ -1,0 +1,9 @@
+# Order of the links in the site header.
+# Removing a link hides it from the header but does not remove the page itself.
+
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Projects"
+    url: /projects/

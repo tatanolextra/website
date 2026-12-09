@@ -1,0 +1,55 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p class="pub-intro">
+  Work where I am first, co-first or corresponding author is listed first, followed by
+  co-authored publications. The complete and continuously updated record is on
+  <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+  (about 1,500 citations, h-index 16, i10-index 19 as of December&nbsp;2026).
+</p>
+
+{% for category in site.publication_category %}
+  {% assign cat_key = category[0] %}
+  {% assign cat_pubs = site.publications | where: "category", cat_key | sort: "date" | reverse %}
+  {% if cat_pubs.size > 0 %}
+    <h2 class="publist-heading">{{ category[1].title }}</h2>
+    <ol class="publist">
+      {% for pub in cat_pubs %}
+        <li class="publist-item">
+          <div class="publist-meta">
+            <span class="pub-badge">{{ pub.type | default: "Paper" }}</span>
+            {% if pub.role %}<span class="pub-badge pub-badge--role">{{ pub.role }}</span>{% endif %}
+          </div>
+          <a class="publist-title" href="{{ pub.permalink | default: pub.url | relative_url }}">{{ pub.title }}</a>
+          <div class="publist-authors">{{ pub.author }}</div>
+          <div class="publist-venue"><em>{{ pub.venue }}</em>{% if pub.date %}, {{ pub.date | date: "%Y" }}{% endif %}</div>
+          <div class="publist-links">
+            <a class="pub-btn" href="{{ pub.permalink | default: pub.url | relative_url }}">Details</a>
+            {% if pub.paperurl %}<a class="pub-btn" href="{{ pub.paperurl }}">DOI</a>{% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  {% endif %}
+{% endfor %}
+
+{% if site.data.coauthored and site.data.coauthored.size > 0 %}
+  <h2 class="publist-heading">Co-Authored Publications</h2>
+  <p class="publist-note">{{ site.data.coauthored.size }} publications with colleagues at Pukyong National University and collaborating groups.</p>
+  <ol class="publist publist--compact">
+    {% for pub in site.data.coauthored %}
+      <li class="publist-item">
+        <div class="publist-meta"><span class="pub-badge">{{ pub.type }}</span></div>
+        <a class="publist-title" href="{{ pub.url }}">{{ pub.title }}</a>
+        <div class="publist-authors">{{ pub.authors }}</div>
+        <div class="publist-venue"><em>{{ pub.venue }}</em>, {{ pub.year }}</div>
+      </li>
+    {% endfor %}
+  </ol>
+{% endif %}

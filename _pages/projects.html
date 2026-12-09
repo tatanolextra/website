@@ -1,0 +1,28 @@
+---
+layout: archive
+title: "Industrial Projects"
+permalink: /projects/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p class="pub-intro">
+  Inspection and imaging systems developed with industrial and institutional partners.
+  For each one I list the target of the system and the part I was responsible for.
+</p>
+
+{% assign projects = site.portfolio | sort: "order" %}
+<ul class="projectlist">
+  {% for project in projects %}
+    <li class="projectlist-item">
+      <div class="publist-meta"><span class="pub-badge">{{ project.field }}</span></div>
+      <a class="publist-title" href="{{ project.permalink | default: project.url | relative_url }}">{{ project.title }}</a>
+      <p class="projectlist-target"><strong>Main target.</strong> {{ project.target }}</p>
+      <p class="projectlist-role"><strong>Role.</strong> {{ project.role }}</p>
+      <div class="publist-links">
+        <a class="pub-btn" href="{{ project.permalink | default: project.url | relative_url }}">Details</a>
+      </div>
+    </li>
+  {% endfor %}
+</ul>
